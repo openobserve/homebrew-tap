@@ -5,21 +5,21 @@
 class O2 < Formula
   desc "OpenObserve CLI - Manage OpenObserve resources from command line"
   homepage "https://github.com/openobserve/o2-cli"
-  version "1.3.0"
+  version "1.3.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/openobserve/o2-cli/releases/download/v1.3.0/o2-darwin-amd64.tar.gz"
-      sha256 "6e182daa1928b37f55b2a22708862733086a95168727e37a141e01670c4968b8"
+      url "https://github.com/openobserve/o2-cli/releases/download/v1.3.1/o2-darwin-amd64.tar.gz"
+      sha256 "e1b1794c33f71c1eea7033cb9d13a255f7d75b88c8150e27858d34f0e8c94363"
 
       define_method(:install) do
         bin.install "o2"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/openobserve/o2-cli/releases/download/v1.3.0/o2-darwin-arm64.tar.gz"
-      sha256 "2b6128ad08f4b4b171ad15b918c726c08a5da3509da5723288603b662198cd81"
+      url "https://github.com/openobserve/o2-cli/releases/download/v1.3.1/o2-darwin-arm64.tar.gz"
+      sha256 "eb6955a13e4e7a21b851ec720ad5a39d3a726308687ab77ebb3897e25fce6597"
 
       define_method(:install) do
         bin.install "o2"
@@ -29,15 +29,15 @@ class O2 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/openobserve/o2-cli/releases/download/v1.3.0/o2-linux-amd64.tar.gz"
-      sha256 "6603d399eb5abd043dc27503e94b090f248975f5b9ed1b4cd4d0f07f584063a9"
+      url "https://github.com/openobserve/o2-cli/releases/download/v1.3.1/o2-linux-amd64.tar.gz"
+      sha256 "aa251400caa5dd00ac997d6f4e1ae9907fe23e3af2e73edb987ba66650c8f9fe"
       define_method(:install) do
         bin.install "o2"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/openobserve/o2-cli/releases/download/v1.3.0/o2-linux-arm64.tar.gz"
-      sha256 "428b30b17561cba88d85d273575ce879efb547d9e2714a67ea74c85cffa79498"
+      url "https://github.com/openobserve/o2-cli/releases/download/v1.3.1/o2-linux-arm64.tar.gz"
+      sha256 "7eafb0e12e09b9a9767a811ad10f0c721bda58fb7216afc7e3ae2d4271ebaf68"
       define_method(:install) do
         bin.install "o2"
       end
